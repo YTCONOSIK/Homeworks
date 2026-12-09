@@ -46,7 +46,7 @@ void SubArr(int* size, int** ptr, int IndexSub) {
 }
 
 
-int main() {
+/*int main() {
 	_setmode(_fileno(stdin), _O_U16TEXT);
 	_setmode(_fileno(stdout), _O_U16TEXT);
 	srand(time(NULL));
@@ -66,4 +66,4 @@ int main() {
 	PrintArr(size, ptr);
 	SubArr(&size, &ptr,2);
 	PrintArr(size, ptr);
-}
+}*/

@@ -18,7 +18,7 @@
     <ClCompile Include="..\..\Max\Max\11.10hmw.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
-    <ClCompile Include="21.10.cpp">
+    <ClCompile Include="0912hmw.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
     <ClCompile Include="04.11hmw.cpp">

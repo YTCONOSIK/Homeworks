@@ -143,7 +143,7 @@
     <ClCompile Include="..\..\Max\Max\11.10hmw.cpp" />
     <ClCompile Include="04.11hmw.cpp" />
     <ClCompile Include="14.11hmw.cpp" />
-    <ClCompile Include="21.10.cpp" />
+    <ClCompile Include="0912hmw.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
